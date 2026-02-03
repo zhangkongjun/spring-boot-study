@@ -222,8 +222,7 @@ public class ContextPairs {
 
 					String leaf = name.substring(start, end);
 					Object previous = destination.put(leaf, value);
-					Assert.state(previous == null,
-							() -> "Duplicate nested pairs added under '%s'".formatted(name));
+					Assert.state(previous == null, () -> "Duplicate nested pairs added under '%s'".formatted(name));
 				}));
 			});
 			result.forEach(pairs);

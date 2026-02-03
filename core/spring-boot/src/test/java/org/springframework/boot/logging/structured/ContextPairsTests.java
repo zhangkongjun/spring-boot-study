@@ -140,8 +140,8 @@ class ContextPairsTests {
 		map.put("a1.b1.c1", "A1B1C1");
 		map.put("a1.b1", "A1B1");
 		assertThatIllegalStateException()
-				.isThrownBy(() -> apply(contextPairs.nested((pairs) -> pairs.addMapEntries((item) -> map))))
-				.withMessage("Duplicate nested pairs added under 'a1.b1'");
+			.isThrownBy(() -> apply(contextPairs.nested((pairs) -> pairs.addMapEntries((item) -> map))))
+			.withMessage("Duplicate nested pairs added under 'a1.b1'");
 	}
 
 	@Test
@@ -151,8 +151,8 @@ class ContextPairsTests {
 		map.put("a1.b1", "A1B1");
 		map.put("a1.b1.c1", "A1B1C1");
 		assertThatIllegalStateException()
-				.isThrownBy(() -> apply(contextPairs.nested((pairs) -> pairs.addMapEntries((item) -> map))))
-				.withMessage("Duplicate nested pairs added under 'a1.b1'");
+			.isThrownBy(() -> apply(contextPairs.nested((pairs) -> pairs.addMapEntries((item) -> map))))
+			.withMessage("Duplicate nested pairs added under 'a1.b1'");
 	}
 
 	@Test
